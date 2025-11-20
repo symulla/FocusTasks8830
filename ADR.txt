@@ -1,0 +1,19 @@
+IST4035 Practical – FocusTasks 8830
+
+Architecture Decision Record (ADR)
+
+1. Chosen Design:
+   - Vanilla HTML/CSS/JS (no frameworks) for transparency and portability.
+   - Closure-based store pattern ensures encapsulation and testability.
+   - map/filter/reduce used for immutability-friendly data transforms.
+
+2. Accessibility & Responsiveness:
+   - Semantic HTML (header, main, footer, section) improves navigation.
+   - One-column mobile-first layout with a single media query for wider screens.
+   - Keyboard accessibility through <label> and <button> elements.
+
+3. Security:
+   - User input validated and escaped before rendering to prevent XSS.
+   - No inline event handlers or global variables for safety and maintainability.
+
+SID4: 8830
